@@ -15,9 +15,9 @@
 
   // Related stories
   const relatedStories = [
-    { headline: 'How America\'s top news organizations escape rigid publishing systems to design beautiful data-driven stories on deadline.', href: 'https://palewi.re/docs/coding-the-news/' },
-    { headline: 'How to install, configure and use Visual Studio Code, GitHub and Copilot', href: 'https://palewi.re/docs/coding-the-news/scripts/week-1/' },
-    { headline: "How to publish a website with Node.JS and GitHub Actions", href:"https://palewi.re/docs/coding-the-news/scripts/week-2/"},
+    { headline: 'Dark Blue' },
+    { headline: 'Normal Blue' },
+    { headline: 'Light Blue'},
   ];
 </script>
 
