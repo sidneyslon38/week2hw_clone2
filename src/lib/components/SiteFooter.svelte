@@ -17,8 +17,8 @@
     <div class="footer-logo">
       <a href="https://www.journalism.cuny.edu/">
         <img 
-          src="{base}/cuny-footer-logo.svg" 
-          alt="Craig Newmark Graduate School of Journalism at CUNY"
+          src="{base}/blue.png" 
+          alt="Blue"
           class="cuny-logo"
         />
       </a>
@@ -26,9 +26,9 @@
     
     <!-- Footer Navigation -->
     <nav class="footer-nav" aria-label="Footer navigation">
-      <a href="https://www.nycitynewsservice.com/about/" class="footer-link">ABOUT US</a>
+      <a href="https://www.nycitynewsservice.com/about/" class="footer-link">ABOUT BLUE</a>
       <span class="footer-divider">|</span>
-      <a href="https://www.nycitynewsservice.com/contact/" class="footer-link">CONTACT US</a>
+      <a href="https://www.nycitynewsservice.com/contact/" class="footer-link">CONTACT BLUE</a>
     </nav>
   </div>
 </footer>

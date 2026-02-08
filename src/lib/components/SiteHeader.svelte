@@ -11,10 +11,10 @@
   <!-- Compact masthead with logo left and nav right -->
   <div class="masthead-wrapper">
     <div class="masthead">
-    <a href="https://www.nycitynewsservice.com/" class="logo" aria-label="NYCity News Service">
+    <a href="https://www.nycitynewsservice.com/" class="logo" aria-label="NYCity Blue Service">
       <!-- Compact HTML/CSS Logo with thin white border -->
       <span class="logo-text">
-        <span class="logo-nycity">NYCITY</span><span class="logo-news-service">News Service</span>
+        <span class="logo-nycity">NYCITY</span><span class="logo-news-service">Blue Service</span>
       </span>
     </a>
 
